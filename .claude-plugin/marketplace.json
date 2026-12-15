@@ -1,0 +1,1 @@
+{"name":"plugins-marketplace-master-e2e","owner":{"name":"Nouter QA"},"plugins":[{"name":"master-kit","source":"./master-kit","description":"Test plugin from a repository whose default branch is master."}]}
